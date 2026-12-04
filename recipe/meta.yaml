@@ -1,5 +1,5 @@
 {% set name = "stats_can" %}
-{% set version = "3.3.0" %}
+{% set version = "3.3.2" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: d3304ebe2053418d9d58b0509def650f5ede133489318c76004b7604e9ab6f07
+  sha256: e6af39cae9a373652862c7a84a5c168a2af8a23d33ac1d04f43108396c79618c
 
 build:
   noarch: python
